@@ -4,171 +4,188 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Açaí Ipanema | Seu momento mais gostoso</title>
+<title>Açaí Ipanema</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
 
 <style>
-:root {
- --purple:#570047;
- --wine:#87004d;
- --pink:#c00068;
- --yellow:#ffd52a;
- --cream:#fff9f2;
- --dark:#23001f;
+:root{
+--purple:#570047;
+--wine:#87004d;
+--pink:#c00068;
+--yellow:#ffd52a;
+--dark:#23001f;
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
- font-family:'Outfit',sans-serif;
- background:#fff;
- color:#2b1428;
- overflow-x:hidden;
+font-family:'Outfit',sans-serif;
+background:#fff;
+color:#2b1428;
+overflow-x:hidden;
+position:relative;
 }
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+z-index:-1;
+pointer-events:none;
+background-image:
+linear-gradient(rgba(255,255,255,.84),rgba(255,255,255,.84)),
+url("https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1600&q=90");
+background-position:center;
+background-size:cover;
+background-repeat:no-repeat;
+opacity:.30;
+}
+
 button{font-family:inherit;cursor:pointer}
 a{text-decoration:none;color:inherit}
 
 header{
- position:fixed;
- top:0;left:0;width:100%;
- z-index:1000;
- display:flex;
- align-items:center;
- justify-content:space-between;
- padding:17px 7%;
- background:rgba(65,0,49,.94);
- backdrop-filter:blur(15px);
- transition:.3s;
+position:fixed;
+top:0;left:0;width:100%;
+z-index:1000;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:17px 7%;
+background:rgba(65,0,49,.94);
+backdrop-filter:blur(15px);
 }
+
 .logo{
- color:white;
- font-family:'Pacifico',cursive;
- font-size:27px;
+color:white;
+font-family:'Pacifico',cursive;
+font-size:27px;
 }
 .logo span{color:var(--yellow)}
+
 nav{display:flex;gap:30px;color:white;font-size:14px;font-weight:600}
 nav a:hover{color:var(--yellow)}
+
 .header-btn,.yellow-btn{
- border:0;
- background:var(--yellow);
- color:#4b003b;
- font-weight:800;
- padding:13px 24px;
- border-radius:30px;
- transition:.3s;
- box-shadow:0 5px 18px #ffcf3540;
+border:0;
+background:var(--yellow);
+color:#4b003b;
+font-weight:800;
+padding:13px 24px;
+border-radius:30px;
+transition:.3s;
+box-shadow:0 5px 18px #ffcf3540;
 }
 .header-btn:hover,.yellow-btn:hover{
- transform:translateY(-4px);
- box-shadow:0 9px 25px #ffcf3570;
+transform:translateY(-4px);
+box-shadow:0 9px 25px #ffcf3570;
 }
 .menu-toggle{display:none;color:white;font-size:27px;background:none;border:0}
 
 .hero{
- min-height:690px;
- padding:150px 8% 80px;
- background:
- radial-gradient(ellipse at 78% 45%,#b00068 0%,transparent 45%),
- linear-gradient(120deg,#4a003d,#87004d 65%,#53003d);
- color:white;
- display:flex;
- align-items:center;
- justify-content:space-between;
- position:relative;
- overflow:hidden;
+min-height:690px;
+padding:150px 8% 80px;
+background:
+radial-gradient(ellipse at 78% 45%,#b00068 0%,transparent 45%),
+linear-gradient(120deg,#4a003d,#87004d 65%,#53003d);
+color:white;
+display:flex;
+align-items:center;
+justify-content:space-between;
+position:relative;
+overflow:hidden;
 }
 .hero:before{
- content:"";
- position:absolute;
- width:500px;height:500px;
- border:1px solid #ffffff18;
- border-radius:50%;
- right:-100px;top:80px;
- box-shadow:0 0 0 40px #ffffff08,0 0 0 80px #ffffff05;
+content:"";
+position:absolute;
+width:500px;height:500px;
+border:1px solid #ffffff18;
+border-radius:50%;
+right:-100px;top:80px;
+box-shadow:0 0 0 40px #ffffff08,0 0 0 80px #ffffff05;
 }
 .hero-content{max-width:520px;z-index:2}
 .eyebrow{
- color:var(--yellow);
- font-weight:800;
- letter-spacing:4px;
- font-size:13px;
- margin-bottom:20px;
+color:var(--yellow);
+font-weight:800;
+letter-spacing:4px;
+font-size:13px;
+margin-bottom:20px;
 }
 .hero h1{
- font-size:clamp(48px,7vw,85px);
- font-weight:900;
- line-height:.98;
- text-transform:uppercase;
+font-size:clamp(48px,7vw,85px);
+font-weight:900;
+line-height:.98;
+text-transform:uppercase;
 }
 .hero h1 span{color:var(--yellow)}
 .hero p{font-size:18px;color:#f8ddec;margin:24px 0 30px}
 .hero-buttons{display:flex;gap:13px;flex-wrap:wrap}
 .outline-btn{
- padding:13px 24px;
- border:1px solid #ffffff80;
- border-radius:30px;
- color:white;
- font-weight:700;
- transition:.3s;
+padding:13px 24px;
+border:1px solid #ffffff80;
+border-radius:30px;
+color:white;
+font-weight:700;
+transition:.3s;
 }
 .outline-btn:hover{background:white;color:var(--purple)}
 .hero-image{
- width:48%;
- max-width:610px;
- position:relative;
- z-index:2;
- animation:float 4s ease-in-out infinite;
+width:48%;
+max-width:610px;
+position:relative;
+z-index:2;
+animation:float 4s ease-in-out infinite;
 }
 .hero-image img{
- width:100%;
- filter:drop-shadow(0 20px 30px #1d001a80);
+width:100%;
+filter:drop-shadow(0 20px 30px #1d001a80);
 }
 @keyframes float{
- 0%,100%{transform:translateY(0) rotate(-2deg)}
- 50%{transform:translateY(-17px) rotate(2deg)}
+0%,100%{transform:translateY(0) rotate(-2deg)}
+50%{transform:translateY(-17px) rotate(2deg)}
 }
 
 .section{padding:90px 7%}
 .section-heading{text-align:center;margin-bottom:45px}
 .section-heading small{
- color:var(--pink);
- font-weight:800;
- letter-spacing:3px;
+color:var(--pink);
+font-weight:800;
+letter-spacing:3px;
 }
 .section-heading h2{
- font-size:clamp(30px,4vw,45px);
- color:var(--purple);
- font-weight:900;
- margin-top:8px;
+font-size:clamp(30px,4vw,45px);
+color:var(--purple);
+font-weight:900;
+margin-top:8px;
 }
 .section-heading p{color:#887b86;margin-top:10px}
 
 .products{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:24px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:24px;
 }
 .product{
- background:white;
- border-radius:19px;
- overflow:hidden;
- box-shadow:0 8px 35px #39002b12;
- transition:.35s;
- border:1px solid #f4eaf1;
+background:rgba(255,255,255,.91);
+backdrop-filter:blur(7px);
+border-radius:19px;
+overflow:hidden;
+box-shadow:0 8px 35px #39002b12;
+transition:.35s;
+border:1px solid #f4eaf1;
 }
 .product:hover{transform:translateY(-9px);box-shadow:0 18px 40px #5c003322}
 .product-image{
- height:205px;
- overflow:hidden;
- position:relative;
- background:#f8e8f2;
+height:205px;
+overflow:hidden;
+background:#f8e8f2;
 }
 .product-image img{
- width:100%;height:100%;
- object-fit:cover;
- transition:.5s;
+width:100%;height:100%;
+object-fit:cover;
+transition:.5s;
 }
 .product:hover .product-image img{transform:scale(1.09)}
 .product-content{padding:20px}
@@ -177,21 +194,21 @@ nav a:hover{color:var(--yellow)}
 .product-bottom{display:flex;justify-content:space-between;align-items:center}
 .price{font-weight:900;font-size:21px;color:var(--pink)}
 .add-btn{
- border:0;background:var(--purple);color:white;
- width:38px;height:38px;border-radius:50%;
- font-size:23px;transition:.3s;
+border:0;background:var(--purple);color:white;
+width:38px;height:38px;border-radius:50%;
+font-size:23px;transition:.3s;
 }
 .add-btn:hover{background:var(--pink);transform:rotate(90deg)}
 
 .builder{
- background:linear-gradient(120deg,#53003e,#87004d);
- color:white;
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:45px;
- align-items:center;
- border-radius:35px;
- padding:55px;
+background:linear-gradient(120deg,#53003e,#87004d);
+color:white;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:45px;
+align-items:center;
+border-radius:35px;
+padding:55px;
 }
 .builder h2{font-size:42px;font-weight:900;color:var(--yellow)}
 .builder p{color:#f4d6e9;margin:14px 0 25px;line-height:1.7}
@@ -200,41 +217,39 @@ nav a:hover{color:var(--yellow)}
 .option-group h3{font-size:17px;margin-bottom:12px}
 .options{display:flex;flex-wrap:wrap;gap:9px}
 .option{
- border:1px solid #ffffff65;
- padding:9px 14px;
- border-radius:30px;
- font-size:13px;
- background:#ffffff10;
- color:white;
- transition:.2s;
+border:1px solid #ffffff65;
+padding:9px 14px;
+border-radius:30px;
+font-size:13px;
+background:#ffffff10;
+color:white;
+transition:.2s;
 }
 .option.selected,.option:hover{
- background:var(--yellow);
- border-color:var(--yellow);
- color:#4b003b;
- font-weight:800;
+background:var(--yellow);
+border-color:var(--yellow);
+color:#4b003b;
+font-weight:800;
 }
 .builder-price{font-size:28px;color:var(--yellow);font-weight:900;margin:20px 0}
 
-.promos{
- background:#fff8fc;
-}
+.promos{background:rgba(255,248,252,.78)}
 .promo-grid{
- display:grid;
- grid-template-columns:repeat(2,1fr);
- gap:22px;
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:22px;
 }
 .promo-card{
- min-height:210px;
- background:linear-gradient(120deg,#590044,#a9005c);
- color:white;
- border-radius:22px;
- padding:28px;
- display:flex;
- align-items:center;
- justify-content:space-between;
- overflow:hidden;
- transition:.3s;
+min-height:210px;
+background:linear-gradient(120deg,#590044,#a9005c);
+color:white;
+border-radius:22px;
+padding:28px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+overflow:hidden;
+transition:.3s;
 }
 .promo-card:hover{transform:scale(1.02)}
 .promo-card h3{font-size:25px;color:var(--yellow)}
@@ -242,16 +257,16 @@ nav a:hover{color:var(--yellow)}
 .promo-card img{width:43%;height:170px;object-fit:cover;border-radius:15px}
 
 .testimonials{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:22px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
 }
 .review{
- background:#fff8fc;
- border:1px solid #f2e2ed;
- padding:27px;
- border-radius:18px;
- transition:.3s;
+background:rgba(255,248,252,.93);
+border:1px solid #f2e2ed;
+padding:27px;
+border-radius:18px;
+transition:.3s;
 }
 .review:hover{transform:translateY(-6px)}
 .stars{color:#f5b900;font-size:20px;letter-spacing:3px}
@@ -260,59 +275,58 @@ nav a:hover{color:var(--yellow)}
 .review small{color:#a294a0}
 
 .location{
- background:#4d003d;
- color:white;
- padding:60px 8%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- gap:30px;
- flex-wrap:wrap;
+background:#4d003d;
+color:white;
+padding:60px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:30px;
+flex-wrap:wrap;
 }
 .location h2{font-size:32px;color:var(--yellow)}
 .location p{color:#f4d9e9;margin-top:10px}
 .location a{display:inline-block;margin-top:18px}
 
 footer{
- background:#26001f;
- color:#d7b9cf;
- text-align:center;
- padding:28px;
- font-size:13px;
+background:#26001f;
+color:#d7b9cf;
+text-align:center;
+padding:28px;
+font-size:13px;
 }
 footer strong{color:var(--yellow)}
 
-/* Carrinho */
 .cart-float{
- position:fixed;
- right:23px;bottom:23px;
- z-index:900;
- width:62px;height:62px;
- border-radius:50%;
- background:var(--yellow);
- color:#4d003d;
- border:0;
- font-size:25px;
- box-shadow:0 7px 25px #0003;
+position:fixed;
+right:23px;bottom:23px;
+z-index:900;
+width:62px;height:62px;
+border-radius:50%;
+background:var(--yellow);
+color:#4d003d;
+border:0;
+font-size:25px;
+box-shadow:0 7px 25px #0003;
 }
 .cart-count{
- position:absolute;top:-5px;right:-4px;
- background:#e40062;color:white;
- width:23px;height:23px;
- border-radius:50%;font-size:12px;
- display:grid;place-items:center;font-weight:900;
+position:absolute;top:-5px;right:-4px;
+background:#e40062;color:white;
+width:23px;height:23px;
+border-radius:50%;font-size:12px;
+display:grid;place-items:center;font-weight:900;
 }
 .cart-panel{
- position:fixed;
- z-index:1200;
- right:-460px;top:0;
- width:min(420px,100%);
- height:100vh;
- background:white;
- box-shadow:-10px 0 50px #0002;
- padding:25px;
- transition:.4s;
- display:flex;flex-direction:column;
+position:fixed;
+z-index:1200;
+right:-460px;top:0;
+width:min(420px,100%);
+height:100vh;
+background:white;
+box-shadow:-10px 0 50px #0002;
+padding:25px;
+transition:.4s;
+display:flex;flex-direction:column;
 }
 .cart-panel.open{right:0}
 .cart-header{display:flex;justify-content:space-between;align-items:center}
@@ -320,39 +334,39 @@ footer strong{color:var(--yellow)}
 .close-cart{background:none;border:0;font-size:27px;color:var(--purple)}
 .cart-items{flex:1;overflow:auto;margin:25px 0}
 .cart-item{
- padding:15px 0;
- border-bottom:1px solid #eee;
- display:flex;justify-content:space-between;gap:10px;
+padding:15px 0;
+border-bottom:1px solid #eee;
+display:flex;justify-content:space-between;gap:10px;
 }
 .cart-item h4{color:var(--purple)}
 .cart-item small{color:#888}
 .remove-btn{border:0;background:none;color:#d00058;font-size:18px}
 .cart-total{
- border-top:1px solid #eee;
- padding-top:18px;
- font-size:23px;font-weight:900;
- display:flex;justify-content:space-between;
- color:var(--purple);
+border-top:1px solid #eee;
+padding-top:18px;
+font-size:23px;font-weight:900;
+display:flex;justify-content:space-between;
+color:var(--purple);
 }
 .checkout{
- margin-top:18px;width:100%;
- padding:16px;border:0;border-radius:30px;
- background:#20c66b;color:white;
- font-size:16px;font-weight:900;
+margin-top:18px;width:100%;
+padding:16px;border:0;border-radius:30px;
+background:#20c66b;color:white;
+font-size:16px;font-weight:900;
 }
 .empty{text-align:center;color:#999;padding:50px 0}
 .overlay{
- position:fixed;inset:0;background:#0007;
- z-index:1100;display:none;
+position:fixed;inset:0;background:#0007;
+z-index:1100;display:none;
 }
 .overlay.show{display:block}
 
 .toast{
- position:fixed;bottom:100px;left:50%;
- transform:translate(-50%,20px);
- background:#290020;color:white;
- padding:13px 22px;border-radius:30px;
- opacity:0;pointer-events:none;transition:.3s;z-index:1500;
+position:fixed;bottom:100px;left:50%;
+transform:translate(-50%,20px);
+background:#290020;color:white;
+padding:13px 22px;border-radius:30px;
+opacity:0;pointer-events:none;transition:.3s;z-index:1500;
 }
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
@@ -360,43 +374,43 @@ footer strong{color:var(--yellow)}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
 @media(max-width:900px){
- .products{grid-template-columns:repeat(2,1fr)}
- .hero{min-height:auto;padding-top:140px}
- .hero-image{width:45%}
- .builder{padding:35px;gap:25px}
+.products{grid-template-columns:repeat(2,1fr)}
+.hero{min-height:auto;padding-top:140px}
+.hero-image{width:45%}
+.builder{padding:35px;gap:25px}
 }
 @media(max-width:650px){
- header{padding:14px 5%}
- .menu-toggle{display:block}
- nav{
-  display:none;position:absolute;top:65px;left:0;
-  width:100%;background:#52003e;
-  flex-direction:column;padding:25px;
- }
- nav.active{display:flex}
- .header-btn{padding:10px 14px;font-size:12px}
- .hero{flex-direction:column;text-align:center;padding:125px 6% 55px}
- .hero h1{font-size:55px}
- .hero p{font-size:15px}
- .hero-buttons{justify-content:center}
- .hero-image{width:100%;margin-top:35px}
- .section{padding:65px 5%}
- .products{gap:12px}
- .product-image{height:145px}
- .product-content{padding:13px}
- .product-content h3{font-size:16px}
- .product-content p{font-size:12px}
- .price{font-size:17px}
- .add-btn{width:34px;height:34px}
- .builder{grid-template-columns:1fr;padding:28px 20px}
- .builder h2{font-size:33px}
- .builder-image{grid-row:1}
- .promo-grid{grid-template-columns:1fr}
- .promo-card{min-height:180px;padding:18px}
- .promo-card h3{font-size:21px}
- .promo-card img{height:140px}
- .testimonials{grid-template-columns:1fr}
- .location{padding:45px 7%}
+header{padding:14px 5%}
+.menu-toggle{display:block}
+nav{
+display:none;position:absolute;top:65px;left:0;
+width:100%;background:#52003e;
+flex-direction:column;padding:25px;
+}
+nav.active{display:flex}
+.header-btn{padding:10px 14px;font-size:12px}
+.hero{flex-direction:column;text-align:center;padding:125px 6% 55px}
+.hero h1{font-size:55px}
+.hero p{font-size:15px}
+.hero-buttons{justify-content:center}
+.hero-image{width:100%;margin-top:35px}
+.section{padding:65px 5%}
+.products{gap:12px}
+.product-image{height:145px}
+.product-content{padding:13px}
+.product-content h3{font-size:16px}
+.product-content p{font-size:12px}
+.price{font-size:17px}
+.add-btn{width:34px;height:34px}
+.builder{grid-template-columns:1fr;padding:28px 20px}
+.builder h2{font-size:33px}
+.builder-image{grid-row:1}
+.promo-grid{grid-template-columns:1fr}
+.promo-card{min-height:180px;padding:18px}
+.promo-card h3{font-size:21px}
+.promo-card img{height:140px}
+.testimonials{grid-template-columns:1fr}
+.location{padding:45px 7%}
 }
 </style>
 </head>
@@ -404,296 +418,284 @@ footer strong{color:var(--yellow)}
 <body>
 
 <header>
- <a href="#" class="logo">Açaí<span>.</span></a>
- <button class="menu-toggle" onclick="toggleMenu()">☰</button>
- <nav id="nav">
-  <a href="#combos">Cardápio</a>
-  <a href="#promocoes">Promoções</a>
-  <a href="#monte">Monte seu açaí</a>
-  <a href="#avaliacoes">Avaliações</a>
-  <a href="#contato">Contato</a>
- </nav>
- <a class="header-btn" href="#combos">Fazer pedido</a>
+<a href="#" class="logo">Açaí<span>.</span></a>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+<nav id="nav">
+<a href="#combos">Cardápio</a>
+<a href="#promocoes">Promoções</a>
+<a href="#monte">Monte seu açaí</a>
+<a href="#avaliacoes">Avaliações</a>
+<a href="#contato">Contato</a>
+</nav>
+<a class="header-btn" href="#combos">Fazer pedido</a>
 </header>
 
 <section class="hero">
- <div class="hero-content">
-  <div class="eyebrow">AÇAÍ IPANEMA • SABOR DE VERDADE</div>
-  <h1>JÁ TOMOU <span>SEU AÇAÍ</span> HOJE?</h1>
-  <p>Uma explosão de sabor em cada colherada. Escolha seus favoritos e monte a combinação perfeita!</p>
-  <div class="hero-buttons">
-   <a href="#combos" class="yellow-btn">Explorar cardápio ↗</a>
-   <a href="#monte" class="outline-btn">Monte seu açaí</a>
-  </div>
- </div>
- <div class="hero-image">
-  <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1000&q=90" alt="Açaí com frutas e acompanhamentos">
- </div>
+<div class="hero-content">
+<div class="eyebrow">AÇAÍ IPANEMA • SABOR DE VERDADE</div>
+<h1>JÁ TOMOU <span>SEU AÇAÍ</span> HOJE?</h1>
+<p>Uma explosão de sabor em cada colherada. Escolha seus favoritos e monte a combinação perfeita!</p>
+<div class="hero-buttons">
+<a href="#combos" class="yellow-btn">Explorar cardápio ↗</a>
+<a href="#monte" class="outline-btn">Monte seu açaí</a>
+</div>
+</div>
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1000&q=90" alt="Açaí com frutas">
+</div>
 </section>
 
 <section class="section reveal" id="combos">
- <div class="section-heading">
-  <small>ESCOLHA SEU FAVORITO</small>
-  <h2>Nosso cardápio</h2>
-  <p>Preparado com carinho para deixar seu dia mais gostoso.</p>
- </div>
- <div class="products" id="product-list"></div>
+<div class="section-heading">
+<small>ESCOLHA SEU FAVORITO</small>
+<h2>Nosso cardápio</h2>
+<p>Preparado com carinho para deixar seu dia mais gostoso.</p>
+</div>
+<div class="products" id="product-list"></div>
 </section>
 
 <section class="section" id="monte">
- <div class="builder reveal">
-  <div>
-   <small style="color:#ffd52a;font-weight:800;letter-spacing:3px">DO SEU JEITO</small>
-   <h2>MONTE SEU AÇAÍ!</h2>
-   <p>Quem manda é você! Escolha o tamanho, a base e seus acompanhamentos favoritos.</p>
+<div class="builder reveal">
+<div>
+<small style="color:#ffd52a;font-weight:800;letter-spacing:3px">DO SEU JEITO</small>
+<h2>MONTE SEU AÇAÍ!</h2>
+<p>Quem manda é você! Escolha o tamanho, a base e seus acompanhamentos favoritos.</p>
 
-   <div class="option-group">
-    <h3>1. Escolha o tamanho</h3>
-    <div class="options" id="sizes"></div>
-   </div>
+<div class="option-group">
+<h3>1. Escolha o tamanho</h3>
+<div class="options" id="sizes"></div>
+</div>
+<div class="option-group">
+<h3>2. Escolha até 2 bases</h3>
+<div class="options" id="bases"></div>
+</div>
+<div class="option-group">
+<h3>3. Complementos</h3>
+<div class="options" id="extras"></div>
+</div>
+<div class="option-group">
+<h3>4. Frutas</h3>
+<div class="options" id="fruits"></div>
+</div>
+<div class="option-group">
+<h3>5. Coberturas</h3>
+<div class="options" id="toppings"></div>
+</div>
 
-   <div class="option-group">
-    <h3>2. Escolha até 2 bases</h3>
-    <div class="options" id="bases"></div>
-   </div>
-
-   <div class="option-group">
-    <h3>3. Complementos</h3>
-    <div class="options" id="extras"></div>
-   </div>
-
-   <div class="option-group">
-    <h3>4. Frutas</h3>
-    <div class="options" id="fruits"></div>
-   </div>
-
-   <div class="option-group">
-    <h3>5. Coberturas</h3>
-    <div class="options" id="toppings"></div>
-   </div>
-
-   <div class="builder-price" id="builder-price">R$ 13,50</div>
-   <button class="yellow-btn" onclick="addCustom()">Adicionar ao carrinho +</button>
-  </div>
-
-  <div class="builder-image">
-   <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=900&q=85" alt="Tigela de açaí">
-  </div>
- </div>
+<div class="builder-price" id="builder-price">R$ 13,50</div>
+<button class="yellow-btn" onclick="addCustom()">Adicionar ao carrinho +</button>
+</div>
+<div class="builder-image">
+<img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=900&q=85" alt="Tigela de açaí">
+</div>
+</div>
 </section>
 
 <section class="section promos" id="promocoes">
- <div class="section-heading">
-  <small>OFERTAS ESPECIAIS</small>
-  <h2>Vai uma delícia dessas?</h2>
-  <p>Confira nossas porções e pastéis.</p>
- </div>
- <div class="promo-grid">
-  <div class="promo-card">
-   <div>
-    <h3>Batatas especiais</h3>
-    <p>Crocantes, saborosas e com muito cheddar!</p>
-    <button class="yellow-btn" onclick="goToProduct('Batata pequena')">Pedir agora</button>
-   </div>
-   <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=85" alt="Batata frita">
-  </div>
-  <div class="promo-card">
-   <div>
-    <h3>Pastéis deliciosos</h3>
-    <p>Recheios caprichados para matar sua fome.</p>
-    <button class="yellow-btn" onclick="goToProduct('Pastel de carne')">Pedir agora</button>
-   </div>
-   <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=500&q=85" alt="Pastéis">
-  </div>
- </div>
+<div class="section-heading">
+<small>OFERTAS ESPECIAIS</small>
+<h2>Vai uma delícia dessas?</h2>
+<p>Confira nossas porções e pastéis.</p>
+</div>
+<div class="promo-grid">
+<div class="promo-card">
+<div>
+<h3>Batatas especiais</h3>
+<p>Crocantes, saborosas e com muito cheddar!</p>
+<button class="yellow-btn" onclick="goToProduct('Batata pequena')">Pedir agora</button>
+</div>
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=85" alt="Batata frita">
+</div>
+<div class="promo-card">
+<div>
+<h3>Pastéis deliciosos</h3>
+<p>Recheios caprichados para matar sua fome.</p>
+<button class="yellow-btn" onclick="goToProduct('Pastel de carne')">Pedir agora</button>
+</div>
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=500&q=85" alt="Pastéis">
+</div>
+</div>
 </section>
 
 <section class="section reveal">
- <div class="section-heading">
-  <small>MAIS SABOR, MAIS FELICIDADE</small>
-  <h2>Batatas e porções</h2>
- </div>
- <div class="products" id="potato-list"></div>
+<div class="section-heading">
+<small>FEITOS COM CARINHO</small>
+<h2>Batatas e porções</h2>
+</div>
+<div class="products" id="potato-list"></div>
 </section>
 
 <section class="section reveal">
- <div class="section-heading">
-  <small>FEITOS COM CARINHO</small>
-  <h2>Nossos pastéis</h2>
- </div>
- <div class="products" id="pastel-list"></div>
+<div class="section-heading">
+<small>PARA MATAR A FOME</small>
+<h2>Nossos pastéis</h2>
+</div>
+<div class="products" id="pastel-list"></div>
 </section>
 
 <section class="section reveal" id="avaliacoes">
- <div class="section-heading">
-  <small>QUEM EXPERIMENTA, APROVA!</small>
-  <h2>O que dizem nossos clientes</h2>
- </div>
- <div class="testimonials">
-  <div class="review">
-   <div class="stars">★★★★★</div>
-   <p>"Açaí maravilhoso! Boa quantidade, cremes ótimos, lanches ótimos e um pastel recheadíssimo."</p>
-   <h4>Marcelo Gomes</h4>
-   <small>Avaliação do Google</small>
-  </div>
-  <div class="review">
-   <div class="stars">★★★★★</div>
-   <p>"Ótimo atendimento, excelente e açaí de qualidade!!"</p>
-   <h4>Letícia Miller</h4>
-   <small>Avaliação do Google</small>
-  </div>
-  <div class="review">
-   <div class="stars">★★★★★</div>
-   <p>"Top demais, recomendo muito!"</p>
-   <h4>Gabriel Negreiros</h4>
-   <small>Avaliação do Google</small>
-  </div>
-  <div class="review">
-   <div class="stars">★★★★☆</div>
-   <p>"O lugar é bem legal e familiar!"</p>
-   <h4>Israel Souza</h4>
-   <small>Avaliação do Google</small>
-  </div>
-  <div class="review">
-   <div class="stars">★★★★★</div>
-   <p>"Bom atendimento e pertinho de casa."</p>
-   <h4>Angelina Maia</h4>
-   <small>Avaliação do Google</small>
-  </div>
-  <div class="review">
-   <div class="stars">★★★★★</div>
-   <p>"Ótimo açaí!"</p>
-   <h4>William Lourenço</h4>
-   <small>Avaliação do Google</small>
-  </div>
- </div>
+<div class="section-heading">
+<small>QUEM EXPERIMENTA, APROVA!</small>
+<h2>O que dizem nossos clientes</h2>
+</div>
+<div class="testimonials">
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>"Açaí maravilhoso! Boa quantidade, cremes ótimos, lanches ótimos e um pastel recheadíssimo."</p>
+<h4>Marcelo Gomes</h4>
+<small>Avaliação do Google</small>
+</div>
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>"Ótimo atendimento, excelente e açaí de qualidade!!"</p>
+<h4>Letícia Miller</h4>
+<small>Avaliação do Google</small>
+</div>
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>"Top demais, recomendo muito!"</p>
+<h4>Gabriel Negreiros</h4>
+<small>Avaliação do Google</small>
+</div>
+<div class="review">
+<div class="stars">★★★★☆</div>
+<p>"O lugar é bem legal e familiar!"</p>
+<h4>Israel Souza</h4>
+<small>Avaliação do Google</small>
+</div>
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>"Bom atendimento e pertinho de casa."</p>
+<h4>Angelina Maia</h4>
+<small>Avaliação do Google</small>
+</div>
+<div class="review">
+<div class="stars">★★★★★</div>
+<p>"Ótimo açaí!"</p>
+<h4>William Lourenço</h4>
+<small>Avaliação do Google</small>
+</div>
+</div>
 </section>
 
 <section class="location" id="contato">
- <div>
-  <small style="color:#ffd52a;letter-spacing:3px">VENHA NOS VISITAR</small>
-  <h2>Açaí Ipanema</h2>
-  <p>📍 Rua Jasper, 50 — São Bernardo do Campo, SP</p>
-  <p>📞 (11) 94545-1393</p>
-  <a class="yellow-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Rua+Jasper+50+Sao+Bernardo+do+Campo+SP">Ver localização ↗</a>
- </div>
- <div>
-  <h2>Peça já o seu!</h2>
-  <p>Seu pedido está a poucos cliques de distância.</p>
-  <a class="yellow-btn" target="_blank" href="https://wa.me/5511945451393">Chamar no WhatsApp ↗</a>
- </div>
+<div>
+<small style="color:#ffd52a;letter-spacing:3px">VENHA NOS VISITAR</small>
+<h2>Açaí Ipanema</h2>
+<p>📍 Rua Jasper, 50 — São Bernardo do Campo, SP</p>
+<p>📞 (11) 94545-1393</p>
+<a class="yellow-btn" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Rua+Jasper+50+Sao+Bernardo+do+Campo+SP">Ver localização ↗</a>
+</div>
+<div>
+<h2>Peça já o seu!</h2>
+<p>Seu pedido está a poucos cliques de distância.</p>
+<a class="yellow-btn" target="_blank" href="https://wa.me/5511945451393">Chamar no WhatsApp ↗</a>
+</div>
 </section>
 
 <footer>
- <div class="logo">Açaí<span>.</span> Ipanema</div>
- <p style="margin-top:12px">© 2026 Açaí Ipanema. Todos os direitos reservados.</p>
- <p style="margin-top:7px">Feito para quem ama um bom açaí 💜</p>
+<div class="logo">Açaí<span>.</span> Ipanema</div>
+<p style="margin-top:12px">© 2026 Açaí Ipanema. Todos os direitos reservados.</p>
+<p style="margin-top:7px">Feito para quem ama um bom açaí 💜</p>
 </footer>
 
 <button class="cart-float" onclick="openCart()">
- 🛒 <span class="cart-count" id="cart-count">0</span>
+🛒 <span class="cart-count" id="cart-count">0</span>
 </button>
 
 <div class="overlay" id="overlay" onclick="closeCart()"></div>
 
 <aside class="cart-panel" id="cart-panel">
- <div class="cart-header">
-  <h2>🛒 Seu carrinho</h2>
-  <button class="close-cart" onclick="closeCart()">×</button>
- </div>
- <div class="cart-items" id="cart-items">
-  <div class="empty">Seu carrinho está vazio 🍇</div>
- </div>
- <div class="cart-total">
-  <span>Total</span>
-  <span id="cart-total">R$ 0,00</span>
- </div>
- <button class="checkout" onclick="checkout()">Finalizar pelo WhatsApp ↗</button>
+<div class="cart-header">
+<h2>🛒 Seu carrinho</h2>
+<button class="close-cart" onclick="closeCart()">×</button>
+</div>
+<div class="cart-items" id="cart-items">
+<div class="empty">Seu carrinho está vazio 🍇</div>
+</div>
+<div class="cart-total">
+<span>Total</span>
+<span id="cart-total">R$ 0,00</span>
+</div>
+<button class="checkout" onclick="checkout()">Finalizar pelo WhatsApp ↗</button>
 </aside>
 
 <div class="toast" id="toast">Adicionado ao carrinho!</div>
 
 <script>
-const money = n => n.toLocaleString('pt-BR',{
- style:'currency',currency:'BRL'
-});
+const money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
 
-const products = [
- {name:'Açaí 200ml',desc:'Pequeno e delicioso.',price:13.50,img:'https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=600&q=85'},
- {name:'Açaí 300ml',desc:'Na medida certa para você.',price:17,img:'https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=600&q=85'},
- {name:'Açaí 400ml',desc:'Mais sabor em cada colherada.',price:20,img:'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=85'},
- {name:'Açaí 500ml',desc:'Para quem ama açaí!',price:24,img:'https://images.unsplash.com/photo-1505576399271-565b52d4ac71?auto=format&fit=crop&w=600&q=85'}
+const products=[
+{name:'Açaí 200ml',desc:'Pequeno e delicioso.',price:13.50,img:'https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=600&q=85'},
+{name:'Açaí 300ml',desc:'Na medida certa para você.',price:17,img:'https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=600&q=85'},
+{name:'Açaí 400ml',desc:'Mais sabor em cada colherada.',price:20,img:'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=85'},
+{name:'Açaí 500ml',desc:'Para quem ama açaí!',price:24,img:'https://images.unsplash.com/photo-1505576399271-565b52d4ac71?auto=format&fit=crop&w=600&q=85'}
 ];
 
-const potatoes = [
- {name:'Batata simples',desc:'Batata frita na hamburgueira.',price:20,img:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=85'},
- {name:'Batata pequena',desc:'Cheddar, catupiry, bacon e calabresa.',price:25,img:'https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=600&q=85'},
- {name:'Batata média',desc:'Cheddar, catupiry, bacon e calabresa.',price:40,img:'https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&w=600&q=85'},
- {name:'Batata grande',desc:'Uma porção caprichada para compartilhar.',price:53,img:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=85'}
+const potatoes=[
+{name:'Batata simples',desc:'Batata frita na hamburgueira.',price:20,img:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=85'},
+{name:'Batata pequena',desc:'Cheddar, catupiry, bacon e calabresa.',price:25,img:'https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=600&q=85'},
+{name:'Batata média',desc:'Cheddar, catupiry, bacon e calabresa.',price:40,img:'https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&w=600&q=85'},
+{name:'Batata grande',desc:'Porção caprichada para compartilhar.',price:53,img:'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=85'}
 ];
 
-const pastels = [
- {name:'Pastel de carne',desc:'Carne moída temperada.',price:15,img:'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85'},
- {name:'Pastel de frango',desc:'Frango desfiado temperado.',price:15,img:'https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=600&q=85'},
- {name:'Pastel de queijo',desc:'Queijo derretido e saboroso.',price:15,img:'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85'},
- {name:'Pastel especial',desc:'Carne, ovo, queijo, catupiry e presunto.',price:25,img:'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85'}
+const pastels=[
+{name:'Pastel de carne',desc:'Carne moída temperada.',price:15,img:'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85'},
+{name:'Pastel de frango',desc:'Frango desfiado temperado.',price:15,img:'https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=600&q=85'},
+{name:'Pastel de queijo',desc:'Queijo derretido e saboroso.',price:15,img:'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85'},
+{name:'Pastel especial',desc:'Carne, ovo, queijo, catupiry e presunto.',price:25,img:'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=85'}
 ];
 
-let cart = [];
+let cart=[];
 
 function renderProducts(list,id){
- document.getElementById(id).innerHTML=list.map((p,i)=>`
-  <article class="product">
-   <div class="product-image">
-    <img src="${p.img}" alt="${p.name}" loading="lazy">
-   </div>
-   <div class="product-content">
-    <h3>${p.name}</h3>
-    <p>${p.desc}</p>
-    <div class="product-bottom">
-     <span class="price">${money(p.price)}</span>
-     <button class="add-btn" onclick="addProduct('${id}',${i})">+</button>
-    </div>
-   </div>
-  </article>
- `).join('');
+document.getElementById(id).innerHTML=list.map((p,i)=>`
+<article class="product">
+<div class="product-image">
+<img src="${p.img}" alt="${p.name}" loading="lazy">
+</div>
+<div class="product-content">
+<h3>${p.name}</h3>
+<p>${p.desc}</p>
+<div class="product-bottom">
+<span class="price">${money(p.price)}</span>
+<button class="add-btn" onclick="addProduct('${id}',${i})">+</button>
+</div>
+</div>
+</article>`).join('');
 }
+
 renderProducts(products,'product-list');
 renderProducts(potatoes,'potato-list');
 renderProducts(pastels,'pastel-list');
 
 function addProduct(list,index){
- const source={
-  'product-list':products,
-  'potato-list':potatoes,
-  'pastel-list':pastels
- };
- const p=source[list][index];
- cart.push({name:p.name,price:p.price,details:''});
- updateCart();
- showToast('Adicionado ao carrinho!');
+const source={'product-list':products,'potato-list':potatoes,'pastel-list':pastels};
+const p=source[list][index];
+cart.push({name:p.name,price:p.price,details:''});
+updateCart();
+showToast('Adicionado ao carrinho!');
 }
 
 function goToProduct(name){
- const all=[...potatoes,...pastels];
- const p=all.find(x=>x.name===name);
- if(p){
-  cart.push({name:p.name,price:p.price,details:''});
-  updateCart();
-  showToast('Adicionado ao carrinho!');
-  openCart();
- }
+const p=[...potatoes,...pastels].find(x=>x.name===name);
+if(p){
+cart.push({name:p.name,price:p.price,details:''});
+updateCart();
+showToast('Adicionado ao carrinho!');
+openCart();
+}
 }
 
-/* Montagem do açaí */
 const sizeData=[
- {name:'200ml',price:13.50},
- {name:'300ml',price:17},
- {name:'400ml',price:20},
- {name:'500ml',price:24},
- {name:'770ml',price:31},
- {name:'1 litro',price:48}
+{name:'200ml',price:13.50},
+{name:'300ml',price:17},
+{name:'400ml',price:20},
+{name:'500ml',price:24},
+{name:'770ml',price:31},
+{name:'1 litro',price:48}
 ];
+
 const baseData=['Açaí','Frozem','Maracujá','Creme de avelã','Creme de tapioca','Ferrero Rocher','Ninho trufado','Cupuaçu','Moranguete','Flocos'];
 const extraData=['Paçoca','Chocball','Granola','Sucrilhos','Amendoim','Leite em pó','Ovomaltine',"M&M's"];
 const fruitData=['Banana','Manga','Uva','Morango','Abacaxi','Kiwi'];
@@ -706,11 +708,11 @@ let chosenFruits=[];
 let chosenToppings=[];
 
 function createOptions(id,data,type){
- document.getElementById(id).innerHTML=data.map((v,i)=>`
-  <button class="option ${type==='size'&&i===0?'selected':''}"
-  onclick="chooseOption('${type}',${i},this)">${type==='size'?v.name:v}</button>
- `).join('');
+document.getElementById(id).innerHTML=data.map((v,i)=>`
+<button class="option ${type==='size'&&i===0?'selected':''}" onclick="chooseOption('${type}',${i},this)">${type==='size'?v.name:v}</button>
+`).join('');
 }
+
 createOptions('sizes',sizeData,'size');
 createOptions('bases',baseData,'base');
 createOptions('extras',extraData,'extra');
@@ -718,146 +720,151 @@ createOptions('fruits',fruitData,'fruit');
 createOptions('toppings',toppingData,'topping');
 
 function chooseOption(type,index,button){
- let arr,limit;
- if(type==='size'){
-  chosenSize=index;
-  document.querySelectorAll('#sizes .option').forEach(x=>x.classList.remove('selected'));
-  button.classList.add('selected');
-  updateBuilderPrice();
-  return;
- }
- if(type==='base'){arr=chosenBases;limit=2}
- if(type==='extra'){arr=chosenExtras;limit=5}
- if(type==='fruit'){arr=chosenFruits;limit=5}
- if(type==='topping'){arr=chosenToppings;limit=5}
+let arr,limit;
 
- if(arr.includes(index)){
-  arr.splice(arr.indexOf(index),1);
-  button.classList.remove('selected');
- }else{
-  if(arr.length>=limit){
-   showToast('Limite de '+limit+' opções!');
-   return;
-  }
-  arr.push(index);
-  button.classList.add('selected');
- }
- updateBuilderPrice();
+if(type==='size'){
+chosenSize=index;
+document.querySelectorAll('#sizes .option').forEach(x=>x.classList.remove('selected'));
+button.classList.add('selected');
+updateBuilderPrice();
+return;
+}
+
+if(type==='base'){arr=chosenBases;limit=2}
+if(type==='extra'){arr=chosenExtras;limit=5}
+if(type==='fruit'){arr=chosenFruits;limit=5}
+if(type==='topping'){arr=chosenToppings;limit=5}
+
+if(arr.includes(index)){
+arr.splice(arr.indexOf(index),1);
+button.classList.remove('selected');
+}else{
+if(arr.length>=limit){
+showToast('Limite de '+limit+' opções!');
+return;
+}
+arr.push(index);
+button.classList.add('selected');
+}
+updateBuilderPrice();
+}
+
+function getCustomPrice(){
+let price=sizeData[chosenSize].price;
+price+=chosenExtras.slice(3).length;
+price+=chosenFruits.slice(4).length;
+chosenToppings.forEach(i=>{
+if(i===7)price+=6;
+if(i===8)price+=8;
+});
+return price;
 }
 
 function updateBuilderPrice(){
- let price=sizeData[chosenSize].price;
- chosenBases.slice(2).forEach(()=>price+=2);
- chosenExtras.slice(3).forEach(()=>price+=1);
- chosenFruits.slice(4).forEach(()=>price+=1);
- chosenToppings.forEach(i=>{
-  if(i===7)price+=6;
-  if(i===8)price+=8;
- });
- document.getElementById('builder-price').textContent=money(price);
+document.getElementById('builder-price').textContent=money(getCustomPrice());
 }
 
 function addCustom(){
- const names=arr=>arr.map(i=>i[0]);
- if(chosenBases.length===0){
-  showToast('Escolha pelo menos uma base!');
-  return;
- }
- const price=sizeData[chosenSize].price+
- chosenExtras.slice(3).length+
- chosenFruits.slice(4).length+
- chosenToppings.reduce((s,i)=>s+(i===7?6:i===8?8:0),0);
+if(chosenBases.length===0){
+showToast('Escolha pelo menos uma base!');
+return;
+}
 
- const details=[
-  'Tamanho: '+sizeData[chosenSize].name,
-  'Bases: '+names(chosenBases.map(i=>[baseData[i]])).join(', '),
-  'Complementos: '+names(chosenExtras.map(i=>[extraData[i]])).join(', '),
-  'Frutas: '+names(chosenFruits.map(i=>[fruitData[i]])).join(', '),
-  'Coberturas: '+names(chosenToppings.map(i=>[toppingData[i]])).join(', ')
- ].join(' | ');
+const details=[
+'Tamanho: '+sizeData[chosenSize].name,
+'Bases: '+chosenBases.map(i=>baseData[i]).join(', '),
+'Complementos: '+chosenExtras.map(i=>extraData[i]).join(', '),
+'Frutas: '+chosenFruits.map(i=>fruitData[i]).join(', '),
+'Coberturas: '+chosenToppings.map(i=>toppingData[i]).join(', ')
+].join(' | ');
 
- cart.push({
-  name:'Açaí montado '+sizeData[chosenSize].name,
-  price,
-  details
- });
- updateCart();
- showToast('Seu açaí foi adicionado!');
- openCart();
+cart.push({
+name:'Açaí montado '+sizeData[chosenSize].name,
+price:getCustomPrice(),
+details
+});
+
+updateCart();
+showToast('Seu açaí foi adicionado!');
+openCart();
 }
 
 function updateCart(){
- document.getElementById('cart-count').textContent=cart.length;
- document.getElementById('cart-total').textContent=money(
-  cart.reduce((s,p)=>s+p.price,0)
- );
- document.getElementById('cart-items').innerHTML=cart.length?
- cart.map((p,i)=>`
-  <div class="cart-item">
-   <div>
-    <h4>${p.name}</h4>
-    <small>${p.details||'Produto do cardápio'}</small>
-    <p style="font-weight:800;color:#bd005f;margin-top:7px">${money(p.price)}</p>
-   </div>
-   <button class="remove-btn" onclick="removeItem(${i})">✕</button>
-  </div>
- `).join(''):'<div class="empty">Seu carrinho está vazio 🍇</div>';
+document.getElementById('cart-count').textContent=cart.length;
+document.getElementById('cart-total').textContent=money(cart.reduce((s,p)=>s+p.price,0));
+
+document.getElementById('cart-items').innerHTML=cart.length?
+cart.map((p,i)=>`
+<div class="cart-item">
+<div>
+<h4>${p.name}</h4>
+<small>${p.details||'Produto do cardápio'}</small>
+<p style="font-weight:800;color:#bd005f;margin-top:7px">${money(p.price)}</p>
+</div>
+<button class="remove-btn" onclick="removeItem(${i})">✕</button>
+</div>
+`).join(''):
+'<div class="empty">Seu carrinho está vazio 🍇</div>';
 }
 
 function removeItem(i){
- cart.splice(i,1);
- updateCart();
+cart.splice(i,1);
+updateCart();
 }
 
 function openCart(){
- document.getElementById('cart-panel').classList.add('open');
- document.getElementById('overlay').classList.add('show');
+document.getElementById('cart-panel').classList.add('open');
+document.getElementById('overlay').classList.add('show');
 }
 function closeCart(){
- document.getElementById('cart-panel').classList.remove('open');
- document.getElementById('overlay').classList.remove('show');
+document.getElementById('cart-panel').classList.remove('open');
+document.getElementById('overlay').classList.remove('show');
 }
 
 function checkout(){
- if(!cart.length){
-  showToast('Adicione algum produto primeiro!');
-  return;
- }
- let message='Olá! Gostaria de fazer um pedido no Açaí Ipanema 🍇\n\n';
- cart.forEach((p,i)=>{
-  message+=(i+1)+'. '+p.name+'\n';
-  if(p.details)message+=p.details+'\n';
-  message+='Valor: '+money(p.price)+'\n\n';
- });
- const total=cart.reduce((s,p)=>s+p.price,0);
- message+='*TOTAL: '+money(total)+'*\n\n';
- message+='Gostaria de confirmar meu pedido!';
- window.open('https://wa.me/5511945451393?text='+encodeURIComponent(message),'_blank');
+if(!cart.length){
+showToast('Adicione algum produto primeiro!');
+return;
+}
+
+let message='Olá! Gostaria de fazer um pedido no Açaí Ipanema 🍇\n\n';
+
+cart.forEach((p,i)=>{
+message+=(i+1)+'. '+p.name+'\n';
+if(p.details)message+=p.details+'\n';
+message+='Valor: '+money(p.price)+'\n\n';
+});
+
+const total=cart.reduce((s,p)=>s+p.price,0);
+message+='*TOTAL: '+money(total)+'*\n\nGostaria de confirmar meu pedido!';
+
+window.open('https://wa.me/5511945451393?text='+encodeURIComponent(message),'_blank');
 }
 
 function showToast(msg){
- const el=document.getElementById('toast');
- el.textContent=msg;
- el.classList.add('show');
- setTimeout(()=>el.classList.remove('show'),2300);
+const el=document.getElementById('toast');
+el.textContent=msg;
+el.classList.add('show');
+setTimeout(()=>el.classList.remove('show'),2300);
 }
 
 function toggleMenu(){
- document.getElementById('nav').classList.toggle('active');
+document.getElementById('nav').classList.toggle('active');
 }
+
 document.querySelectorAll('nav a').forEach(a=>{
- a.addEventListener('click',()=>document.getElementById('nav').classList.remove('active'));
+a.addEventListener('click',()=>document.getElementById('nav').classList.remove('active'));
 });
 
-/* Animações ao rolar */
 const observer=new IntersectionObserver(entries=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting){
-   entry.target.classList.add('visible');
-   observer.unobserve(entry.target);
-  }
- });
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('visible');
+observer.unobserve(entry.target);
+}
+});
 },{threshold:.12});
+
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
 
